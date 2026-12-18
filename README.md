@@ -40,5 +40,5 @@ docker run --rm -e API_KEY=your_gemini_api_key knowledge-pipeline
 
 ## Daily Job Logs & Assistant Verification
 
-- **Daily Job Logs**: `<ADD_DAILY_JOB_LOG_LINK_HERE>`
+- **Daily Job Logs**: [GitHub Actions Run #50224166234](https://github.com/HuySowns/knowledge-pipeline/actions/runs/50224166234/job/154898583927)
 - **Assistant Screenshot**: See `docs/assistant-screenshot.png` (answering `"How do I add a YouTube video?"` with cited `Article URL:`).
